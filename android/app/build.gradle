@@ -79,7 +79,7 @@ android {
 
     namespace "com.sampleandroidalwaysallowlistener"
     defaultConfig {
-        applicationId "com.sampleandroidalwaysallowlistener"
+        applicationId "com.roam.RoamReactNativeAndroidAlwaysAllowListener"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1
